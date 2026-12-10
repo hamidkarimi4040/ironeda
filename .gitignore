@@ -1,0 +1,12 @@
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rds
+*.RData
+irondata/
+uploads/
+.Rproj.user/
+.DS_Store
+.vscode/

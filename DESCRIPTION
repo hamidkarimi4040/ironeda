@@ -1,0 +1,20 @@
+
+Package: ironeda
+Type: Package
+Title: Exploratory Data Analysis Tools for Iron Melting Firm Surveys
+Version: 1.0.0
+Authors@R: person,
+    email = "hamidkarimi4040@example.com")
+Description: A small collection of helper functions for exploratory data
+    analysis of firm-level survey data, developed for a cross-sectional
+    stochastic frontier analysis  of the Afghan iron melting industry.
+    The package provides one-call summaries of numeric variables, frequency
+    tables for categorical variables, a missing-data report, and a helper
+    that adds logarithmic variables used in Cobb-Douglas production frontier
+    models.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Video: https://youtu.be/11vQCWXic_k
+
